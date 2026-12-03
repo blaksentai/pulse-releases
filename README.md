@@ -12,3 +12,10 @@ Builds of Pokemon TCG Pulse for 3DS (CIA + latest.txt for the in-game updater). 
 
 After that, Pulse's **Update** button (deck select) reads `latest.txt` here and installs new
 versions itself. Each version is also kept by name (`pulse_v0.4.1.cia` ...).
+
+## Music (for Pulse's boombox)
+
+`music/` holds the tracks the boombox's **Get music** button copies to the SD card
+(`sdmc:/3ds/pulse/music/`). All CC0, from OpenGameArt:
+"Lofi Hip Hop Loop", "Chill Lofi", "Lofi Again", "Funky Hip Hop Lofi Jam" by omfgdude;
+"since 2 am" by TAD (converted to 22 kHz mono WAV).
